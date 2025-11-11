@@ -1,0 +1,87 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+// 1. Import the Astro <Image> component
+import { Image } from 'astro:assets';
+
+// 2. Import our image files
+import portfolioCoffee from '../assets/images/portfolio-coffee.jpg';
+import portfolioSalon from '../assets/images/portfolio-salon.jpg';
+---
+<BaseLayout
+  title="Our Work - Invoza Portfolio"
+  description="See our portfolio of web design and software development projects, including e-commerce sites and custom Progressive Web Apps (PWAs)."
+>
+    <div class="page-content">
+        <div class="container">
+            <h1>Our Work</h1>
+            <p class="sub-heading">
+                We're proud of the solutions we've built. Here is a 
+                selection of our work that demonstrates our skill and 
+                attention to detail.
+            </p>
+
+            <div class="portfolio-grid">
+
+                <article class="portfolio-card">
+                    
+                    <Image 
+                        src={portfolioCoffee} 
+                        width={444}
+                        height={250}
+                        format="webp"
+                        alt="Kigali Coffee Roasters E-commerce Site" 
+                        class="portfolio-image"
+                    />
+
+                    <div class="portfolio-content">
+                        <h3>Kigali Coffee Roasters</h3>
+                        <span class="project-type">Tier 2: E-commerce & MoMo Integration</span>
+                        <p class="project-description">
+                            A concept e-commerce site for a local coffee brand. 
+                            We built a full online store from scratch, 
+                            focusing on a clean design and secure payments.
+                        </p>
+                        <ul class="project-tags">
+                            <li>Astro</li>
+                            <li>Node.js API</li>
+                            <li>Mobile Money API</li>
+                            <li>Stripe</li>
+                            <li>PostgreSQL</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="portfolio-card">
+                    
+                    <Image 
+                        src={portfolioSalon} 
+                        width={444}
+                        height={250}
+                        format="webp"
+                        alt="Kivu Salon Booking PWA" 
+                        class="portfolio-image"
+                    />
+
+                    <div class="portfolio-content">
+                        <h3>Kivu Salon PWA</h3>
+                        <span class="project-type">Tier 2: Booking System (PWA)</span>
+                        <p class="project-description">
+                            A mobile-first Progressive Web App (PWA) to solve 
+                            the scheduling problem for a local salon. 
+                            Clients can book, and owners can manage their calendar.
+                        </p>
+                        <ul class="project-tags">
+                            <li>React (PWA)</li>
+                            <li>Express.js</li>
+                            <li>Offline-Capable</li>
+                            <li>SMS Reminders</li>
+                            <li>Admin Dashboard</li>
+                        </ul>
+                    </div>
+                </article>
+
+            </div>
+
+        </div>
+    </div>
+</BaseLayout>

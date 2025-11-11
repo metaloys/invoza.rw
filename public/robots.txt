@@ -1,0 +1,6 @@
+# Allow all web crawlers to access all content
+User-agent: *
+Allow: /
+
+# Provide a link to our sitemap
+Sitemap: https://invoza.rw/sitemap-index.xml

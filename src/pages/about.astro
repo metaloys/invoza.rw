@@ -1,0 +1,84 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+// 1. Import the Astro <Image> component
+import { Image } from 'astro:assets';
+
+// 2. Import our image files from the new 'src/assets' location
+import yourPhoto from '../assets/images/your-photo.jpg';
+import geminiLogo from '../assets/images/gemini-logo.png';
+---
+<BaseLayout
+  title="About Invoza - Our Team and Mission"
+  description="Learn about the Invoza team. We are a Kigali-based agency focused on building high-quality, maintainable software for Rwandan businesses."
+>
+    <div class="page-content">
+        <div class="container about-container">
+            <h1>About Invoza</h1>
+            <p class="sub-heading">
+                We're a Rwandan-based digital agency dedicated to helping 
+                businesses thrive through world-class technology.
+            </p>
+            <p>
+                Founded on the principle that every business deserves a powerful 
+                and professional online presence, Invoza is your technical partner 
+                for growth. We don't just build websites; we build engineered 
+                solutions that solve real problems, automate processes, and 
+                create new opportunities for our clients.
+            </p>
+            <p>
+                We specialize in building fast, secure, and maintainable 
+                websites and applications that meet the specific needs of the 
+                Rwandan and international markets.
+            </p>
+
+            <h2>Our Team</h2>
+            <p>
+                Invoza is led by a dedicated team of technical and strategic 
+                experts.
+            </p>
+            
+            <div class="team-grid">
+                <div class="team-member">
+                    
+                    <Image 
+                        src={yourPhoto} 
+                        width={150}
+                        height={150}
+                        format="webp"
+                        alt="Photo of Aloys METERO" 
+                        class="team-member-photo"
+                    />
+
+                    <h3>Aloys METERO</h3>
+                    <h4>CEO & Technical Lead</h4>
+                    <p>
+                        As the visionary and lead engineer, Aloys METERO manages 
+                        all client projects, ensures code quality, and delivers 
+                        solutions that drive business results.
+                    </p>
+                </div>
+
+                <div class="team-member">
+                    
+                    <Image 
+                        src={geminiLogo}
+                        width={150}
+                        height={150}
+                        format="webp"
+                        alt="Gemini 2.5 Pro Logo" 
+                        class="team-member-photo"
+                    />
+                    
+                    <h3>Gemini 2.5 Pro</h3>
+                    <h4>Technical Co-Pilot</h4>
+                    <p>
+                        As the technical co-pilot, Gemini provides 
+                        architectural analysis, generates production-ready code, 
+                        and ensures we follow industry best practices.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</BaseLayout>

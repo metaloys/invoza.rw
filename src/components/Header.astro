@@ -1,0 +1,61 @@
+---
+// This is our Header component
+---
+<header class="site-header">
+    <div class="container">
+        <nav class="main-nav" id="main-nav">
+            
+            <a href="/" class="logo">Invoza<span class="logo-dot">.</span></a>
+
+            <button class="hamburger-button" id="hamburger-button" aria-label="Toggle menu" aria-expanded="false">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+            
+            <div class="nav-right-stack">
+                <ul class="nav-links" id="nav-links">
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/services">Services</a></li>
+                    <li><a href="/portfolio">Portfolio</a></li>
+                    <li><a href="/about">About</a></li>
+                    <li><a href="/faq">FAQ</a></li> <li><a href="/contact" class="nav-cta">Contact Us</a></li>
+                </ul>
+
+                <button class="theme-toggle" id="theme-toggle" title="Toggle dark/light mode">
+                    <span class="sun-icon">☀️</span>
+                    <span class="moon-icon">🌙</span>
+                </button>
+            </div>
+
+        </nav>
+    </div>
+</header>
+
+<script>
+    const nav = document.getElementById('main-nav');
+    const hamburgerButton = document.getElementById('hamburger-button');
+
+    hamburgerButton.addEventListener('click', () => {
+        nav.classList.toggle('nav-active');
+        const isExpanded = hamburgerButton.getAttribute('aria-expanded') === 'true';
+        hamburgerButton.setAttribute('aria-expanded', !isExpanded);
+    });
+</script>
+
+<script>
+    const themeToggle = document.getElementById('theme-toggle');
+    const docElement = document.documentElement; // The <html> tag
+
+    themeToggle.addEventListener('click', () => {
+        const isDarkMode = docElement.classList.contains('dark-mode');
+
+        if (isDarkMode) {
+            docElement.className = '';
+            localStorage.setItem('theme', '');
+        } else {
+            docElement.className = 'dark-mode';
+            localStorage.setItem('theme', 'dark-mode');
+        }
+    });
+</script>

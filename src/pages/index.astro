@@ -1,16 +1,49 @@
 ---
-
+import BaseLayout from '../layouts/BaseLayout.astro';
 ---
+<BaseLayout 
+  title="Invoza - Web Development Agency in Rwanda"
+  description="Invoza is a professional web development agency in Kigali, Rwanda. We build high-performance websites, e-commerce stores, and custom software."
+>
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
-</html>
+    <header class="hero-section">
+        <div class="container">
+            <h1>Your Business, Upgraded.</h1>
+            <p class="sub-headline">
+                We build the world-class websites and software you need to grow. 
+                Based in Rwanda, Invoza is your digital partner for local 
+                success and global scale.
+            </p>
+            <a href="/contact" class="cta-button">Get Your Free Quote</a>
+        </div>
+    </header>
+    <main class="services-section">
+        <div class="container">
+            <h2>Our Core Solutions</h2>
+            <div class="services-grid">
+                
+                <div class="service-card">
+                    <h3>Corporate & Professional Websites</h3>
+                    <p>
+                        Your website is your digital front door. We build stunning, fast, and mobile-first sites that build trust and turn visitors into clients.
+                    </p>
+                </div>
+                
+                <div class="service-card">
+                    <h3>E-commerce & Booking Systems</h3>
+                    <p>
+                        Start selling online. We integrate secure payment systems (including Mobile Money) and automated booking calendars so you can make money 24/7.
+                    </p>
+                </div>
+
+                <div class="service-card">
+                    <h3>Custom Business Software</h3>
+                    <p>
+                        Stop using messy spreadsheets. We build custom dashboards, internal tools, and PWA's to automate your work and organize your data.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </main>
+    </BaseLayout>
